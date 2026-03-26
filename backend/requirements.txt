@@ -1,0 +1,16 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+python-multipart==0.0.20
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+Pillow==11.2.1
+torch==2.7.1
+torchvision==0.22.1
+transformers==4.57.0
+setuptools==80.9.0
+einops==0.8.1
+pycocotools==2.0.10
+psutil==7.0.0
+huggingface-hub==0.34.4
+modal==1.0.5
+git+https://github.com/facebookresearch/sam3.git
